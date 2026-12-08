@@ -1,4 +1,6 @@
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF6B00&height=200&section=header&text=GULSANAM&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+</div>
 
 # 🧡 GULSANAM
 ### Python Developer 🐍
